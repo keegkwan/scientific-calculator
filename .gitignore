@@ -1,0 +1,19 @@
+# Local build and IDE artifacts
+build/
+.vs/
+Debug/
+Release/
+x64/
+x86/
+*.obj
+*.o
+*.exe
+*.pdb
+*.ilk
+*.user
+*.log
+output.dat
+program
+program.exe
+test-program
+test-program.exe
